@@ -44,6 +44,9 @@ Firefly
     This extension ([jupyter_firefly_extensions](https://github.com/Caltech-IPAC/jupyter_firefly_extensions)) allows users to visualize interlinked images, catalogs, charts, and more from their notebooks in a Firefly viewer embedded within JupyterLab.
     Check out Firefly's Python API and full capabilities at [firefly-client documentation](https://caltech-ipac.github.io/firefly_client/) and the example notebooks demonstrating them at [IRSA tutorials](https://caltech-ipac.github.io/irsa-tutorials/).
 
+FViewer
+:   FViewer is a HEASARC-supported modern, fast, and interactive viewer for astronomical FITS files and catalogs. If you have ever used traditional desktop tools like ds9, js9 or fv, FViewer may feel familiar, but with a major upgrade. It works as an interactive tool and has python API. Check the [documentation](https://heasarc.github.io/fviewer/) for details.
+
 Terminal
 :   Terminal provides a {term}`command line <terminal>`, which allows users to run shell commands, Emacs, vi, Python, etc.
 
