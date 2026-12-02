@@ -25,7 +25,7 @@ Many of the tools are standard for JupyterLab and more information about them ca
 Below we discuss some of the other tools available via the **Launcher**.
 
 Fornax
-:   The Fornax section contains links to the {ref}`forsc-dashboard`, documentation (this website), and the {ref}`intro-forum`. The 'Tutorial Notebooks' lists all the tutorials available inside the console. The Links to to the 'Rendered' versions of the Fornax and archive notebooks are also available under this section.
+:   The Fornax section contains links to the {ref}`forsc-dashboard`, documentation (this website), and the {ref}`intro-forum`. The 'Tutorial Notebooks' lists all the tutorials available inside the console. The Links to the 'Rendered' versions of the Fornax and archive notebooks are also available under this section.
 
 Notebook and Console
 :   These sections list a subset of the [](#preinstalled-software).
