@@ -25,12 +25,16 @@ Many of the tools are standard for JupyterLab and more information about them ca
 Below we discuss some of the other tools available via the **Launcher**.
 
 Fornax
-:   The Fornax section contains links to the {ref}`forsc-dashboard`, documentation (this website), and the {ref}`intro-forum`. The 'Tutorial Notebooks' lists all the tutorials available inside the console. The Links to the 'Rendered' versions of the Fornax and archive notebooks are also available under this section.
+:   The Fornax section contains links to the {ref}`forsc-dashboard`, documentation (this website), and the {ref}`intro-forum`.
+    The 'Tutorial Notebooks' lists all the tutorials available inside the console.
+    The Links to the 'Rendered' versions of the Fornax and archive notebooks are also available under this section.
 
 Notebook and Console
 :   These sections list a subset of the [](#preinstalled-software).
     Clicking on one will open a {term}`Jupyter Notebook` or {term}`Jupyter Console` connected to the corresponding {term}`kernel`.
-    To connect to any other environment, see [](#select-environment). The small (i) icons next to each kernel give a general description. If unsure what environment to use, start with the general purpose `python3` environment.
+    To connect to any other environment, see [](#select-environment).
+    The small (i) icons next to each kernel give a general description.
+    If unsure what environment to use, start with the general purpose `python3` environment.
 
 VS Code
 :   VS Code (under **Notebook**) will open a new window where you can work in a web-based integrated development environment (IDE).
@@ -45,7 +49,10 @@ Firefly
     Check out Firefly's Python API and full capabilities at [firefly-client documentation](https://caltech-ipac.github.io/firefly_client/) and the example notebooks demonstrating them at [IRSA tutorials](https://caltech-ipac.github.io/irsa-tutorials/).
 
 FViewer
-:   FViewer is a HEASARC-supported modern, fast, and interactive viewer for astronomical FITS files and catalogs. If you have ever used traditional desktop tools like ds9, js9 or fv, FViewer may feel familiar, but with a major upgrade. It works as an interactive tool and has python API. Check the [documentation](https://heasarc.github.io/fviewer/) for details.
+:   FViewer is a HEASARC-supported modern, fast, and interactive viewer for astronomical FITS files and catalogs.
+    If you have ever used traditional desktop tools like ds9, js9 or fv, FViewer may feel familiar, but with a major upgrade.
+    It works as an interactive tool and has python API.
+    Check the [documentation](https://heasarc.github.io/fviewer/) for details.
 
 Terminal
 :   Terminal provides a {term}`command line <terminal>`, which allows users to run shell commands, Emacs, vi, Python, etc.
