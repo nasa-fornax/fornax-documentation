@@ -39,6 +39,6 @@ Each of the NASA Astrophysics Archives also offer notebook tutorials more focuse
 
 [MAST Science Tutorials](https://spacetelescope.github.io/mast_notebooks/)
 
-[HEASARC SciServer Cookbooks](https://github.com/HEASARC/sciserver_cookbooks/blob/main/README.md)
+[HEASARC Tutorials](https://heasarc.github.io/heasarc-tutorials/)
 
 [IRSA Python Tutorial Notebooks](https://caltech-ipac.github.io/irsa-tutorials/)
