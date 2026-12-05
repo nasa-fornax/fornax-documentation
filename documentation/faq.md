@@ -29,7 +29,7 @@ If your notebook kernel, script, or other process terminated unexpectedly, it ma
 Without intervention, a process that tries to use all available memory will crash your whole server.
 To prevent this, Fornax runs a memory watcher in the background that stops processes approaching the server's memory limit before the server crashes.
 
-To check if this was the cause, look for the file `~/_MEMORY_WATCH.txt`.
+To check if this was the cause, look for the file `~/_PROCESS_KILLED_DUE_TO_MEMORY.txt`.
 When the memory watcher stops a process, it records the process ID, time, and memory usage in that file.
 If you see an entry for your process there, either change your code to use less memory or run it on a larger [server size](#server-and-env-options).
 
