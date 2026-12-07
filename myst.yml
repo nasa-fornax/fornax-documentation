@@ -24,6 +24,22 @@ site:
   template: book-theme
   parts:
      banner: "📢 Announcement: The Fornax Science Console welcomes Beta testers."
+  nav:
+    - title: Science Showcase Notebooks
+      url: https://nasa-fornax.github.io/fornax-demo-notebooks/
+    - title: How-to Notebooks
+      url: https://nasa-fornax.github.io/fornax-howtos/
+    - title: Documentation
+      url: /.
+    - title: Archive Notebooks
+      children:
+        - title: IRSA
+          url: https://caltech-ipac.github.io/irsa-tutorials/
+        - title: MAST
+          url: https://spacetelescope.github.io/mast_notebooks/
+        - title: HEASARC
+          url: https://heasarc.github.io/heasarc-tutorials/
+
   options:
      favicon: _static/fornax_favicon.ico
      logo: _static/fornax_logo.png
