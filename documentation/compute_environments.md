@@ -23,7 +23,7 @@ There are two types of Python environments, **pip**-based and **conda**-based.
     The `conda`-based environments are used with packages that are not `pip`-installable.
     These are also installed under `$ENV_DIR`. You can also use `micromamba env list` to list the conda based environments.
 
-    Currently-installed conda-based environments include: `heasoft`, `ciao`, `sas` and `fermi` for high energy astrophysics software.
+    Currently-installed conda-based environments include: `heasoft`, `ciao` and `fermi` for high energy astrophysics software, as well the environments needed to run the SPHEREx tutorial notebooks.
 
 (preinstalled-software)=
 ### Pre-installed Environments
@@ -37,18 +37,21 @@ Each environment has a corresponding {term}`kernel <kernel>` with the same name.
     It has general astronomy and plotting software.
     This is usually a good choice for any work that doesn't involve high-energy data or a Fornax demo notebook.
 
-`py-{notebook-name}`
+`py-demo_notebooks` or `py-{notebook-name}`
 :   These environments are **pip**-based.
-    Each of the Fornax demo notebooks has its own environment with a name of the form `py-{notebook-name}` (e.g. `py-light_curve_collector` and `py-multiband_photometry`) and the packages required to run the notebook pre-installed.
+    Most of the demo notebooks use the environment `py-demo_notebooks` except for the multi-band photometry that uses `py-multiband_photometry`. These environments have the packages required to run the notebook pre-installed.
+    Archive-specific tutorials run on the environments `irsa-tutorials` or `mast-tutorials` are also pre-installed.
     When opening a notebook, the corresponding kernel should automatically start.
     You can also select it from the drop down kernel menu at the top-right of an open notebook.
+    
 
-`heasoft`, `ciao`, `fermi`, `sas`
+`heasoft`, `ciao`, `fermi`
 :   Environments for high energy software are **conda**-based and include:
-    [heasoft](https://heasarc.gsfc.nasa.gov/docs/software/lheasoft/),
+    heasfot (includes both [heasoft](https://heasarc.gsfc.nasa.gov/docs/software/lheasoft/)
+    and [XMM-Newton SAS](https://www.cosmos.esa.int/web/xmm-newton/sas)),
     [Chandra ciao](https://cxc.cfa.harvard.edu/ciao/),
     [Fermi analysis software](https://fermi.gsfc.nasa.gov/ssc/data/analysis/software/),
-    and [XMM-Newton SAS](https://www.cosmos.esa.int/web/xmm-newton/sas).
+    and .
 
 Each environment has a "lock" file that lists the name and version of every software package installed in the environment.
 The lock files can be found on the [latest image release](https://github.com/nasa-fornax/fornax-images/releases/latest) page and in the `$LOCK_DIR` directory on the Fornax Science Console.
@@ -72,10 +75,10 @@ If you open a Fornax demo notebook and get a popup window asking you to select a
 If you open any other notebook and get a popup window asking you to select a kernel, `python3` is usually the best choice, unless you already know which environment you need.
 
 **Terminal:** To activate a specific **pip**-based environment (see {ref}`environment-types` for details) from the {term}`terminal <terminal>`, run: `source $ENV_DIR/{environment-name}/bin/activate`.
-For example, to activate the `py-light_curve_classifier` environment, run:
+For example, to activate the `py-demo_notebooks` environment, run:
 
 ```bash
-source $ENV_DIR/py-light_curve_classifier/bin/activate
+source $ENV_DIR/py-demo_notebooks/bin/activate
 ```
 
 and the following to deactivate it:
