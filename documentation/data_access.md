@@ -54,7 +54,7 @@ In astrophysics, APIs are crucial for:
 2.  **Integration with worldwide Astrophysics Archives**
     Many worldwide astrophysics archives use standardized IVOA-based APIs to provide access to astronomical data, allowing users to interact with multiple data repositories consistently, regardless of the underlying storage or architecture.
     For instance, you can query data from different NASA archives (such as HEASARC, IRSA, and MAST) through the same IVOA-compliant services.
-    Explore astronomy data access services through the [NAVO Directory](https://vao.stsci.edu/directory/keywordsearch.aspx), which aggregates available IVOA services.
+    Explore astronomy data access services through the [NAVO Directory](https://mast.stsci.edu/registry-search/), which aggregates available IVOA services.
 3.  **Broad API Support from General Repositories**
     In addition to specialized astronomical archives, more general data repositories such as **Box** and **Google Cloud Storage** also offer APIs for retrieving and managing data.
     These APIs provide flexibility for integrating astronomical datasets stored in these platforms with other data services or workflows.
